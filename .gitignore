@@ -1,9 +1,6 @@
-# trained models and outputs
+# trained models (re-created by running expense_pipeline.py)
 models/
-# data (downloaded from Kaggle at runtime)
-*.csv
-*.xlsx
-# python / jupyter
+# python
 __pycache__/
 .ipynb_checkpoints/
 .venv/
