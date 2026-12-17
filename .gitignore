@@ -1,0 +1,10 @@
+# trained models and outputs
+models/
+# data (downloaded from Kaggle at runtime)
+*.csv
+*.xlsx
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
