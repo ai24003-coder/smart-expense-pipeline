@@ -1,7 +1,0 @@
-# trained models (re-created by running expense_pipeline.py)
-models/
-# python
-__pycache__/
-.ipynb_checkpoints/
-.venv/
-venv/

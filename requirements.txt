@@ -1,6 +1,0 @@
-tensorflow>=2.13
-scikit-learn
-pandas
-numpy
-matplotlib
-openpyxl

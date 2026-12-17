@@ -1,4 +1,0 @@
-Model,Metric,Result,Baselines / notes
-Classifier (MLP),Accuracy / Macro-F1,0.826 / 0.589,LogReg 0.804 / 0.583; majority 0.674
-Forecaster (LSTM),MAE total next 7d (INR),2405.4,Naive 3031.4; Historical mean 1759.5
-Masked Autoencoder,Injected anomalies detected / false alarms,100% / 5.0%,7 real transactions flagged
